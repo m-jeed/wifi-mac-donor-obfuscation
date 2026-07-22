@@ -1,0 +1,75 @@
+{
+  "pure_strategy": {
+    "saddle_points": null,
+    "value": [
+      0.213415,
+      0.259167
+    ]
+  },
+  "mixed_strategy": {
+    "attacker": {
+      "strategy": {
+        "gnb": 0.728259,
+        "mlp": 0.271741
+      },
+      "game_value": 0.246561
+    },
+    "defender": {
+      "strategy": {
+        "donor_w10_d0.0001": 0.034441,
+        "donor_w10_d0.001": 0.034441,
+        "donor_w10_d0.01": 0.034441,
+        "donor_w10_d0.05": 0.034441,
+        "donor_w10_d0.1": 0.034441,
+        "donor_w10_d0.5": 0.034441,
+        "donor_w10_d1.0": 0.034441,
+        "donor_w10_d5.0": 0.034441,
+        "donor_w60_d0.0001": 0.090559,
+        "donor_w60_d0.001": 0.090559,
+        "donor_w60_d0.01": 0.090559,
+        "donor_w60_d0.05": 0.090559,
+        "donor_w60_d0.1": 0.090559,
+        "donor_w60_d0.5": 0.090559,
+        "donor_w60_d1.0": 0.090559,
+        "donor_w60_d5.0": 0.090559
+      },
+      "game_value": 0.246561
+    }
+  },
+  "robustness": {
+    "minimax_cell": {
+      "row": "donor_w60_d0.0001",
+      "col": "gnb",
+      "value": 0.259167,
+      "std": 0.180218
+    },
+    "cells_within_1std": 289,
+    "cells_within_2std": 371,
+    "total_cells": 1584,
+    "minimax_col_range": 0.782428,
+    "maximin_row_range": 0.259167
+  },
+  "costs": {
+    "attacker_normalized": {
+      "extratrees": 0.5594,
+      "gnb": 0.0033,
+      "knn": 0.0016,
+      "logreg": 0.1098,
+      "mlp": 0.444,
+      "rf": 1.0,
+      "svmrbf": 0.1638,
+      "xgb": 0.6046
+    },
+    "attacker_raw_times_s": {
+      "extratrees": 0.3585,
+      "gnb": 0.0021,
+      "logreg": 0.0703,
+      "xgb": 0.3875,
+      "mlp": 0.2845,
+      "rf": 0.6409,
+      "svmrbf": 0.105,
+      "knn": 0.001
+    },
+    "defender_lambda": 1.0
+  }
+}
